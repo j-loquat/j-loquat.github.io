@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" aria-hidden="true">
+  <defs>
+    <linearGradient id="windLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8ec5c7" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#2c7b82" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#195660"/>
+    </linearGradient>
+    <linearGradient id="swell1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87c2c4"/>
+      <stop offset="100%" stop-color="#3e8a90"/>
+    </linearGradient>
+    <linearGradient id="swell2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c747c"/>
+      <stop offset="100%" stop-color="#144b55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft breeze wash -->
+  <ellipse cx="144" cy="84" rx="116" ry="56" fill="#e1f1f1" opacity="0.65"/>
+
+  <!-- Graceful sweeping wind currents -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30,64 C74,64 114,42 162,44 C194,45 214,32 212,20 C210,11 196,10 192,19 C189,26 196,32 203,31" stroke="url(#windLine)" stroke-width="5"/>
+    <path d="M48,88 C98,88 148,66 206,68 C236,69 248,54 242,42 C236,32 222,34 220,44" stroke="url(#windLine)" stroke-width="6"/>
+    <path d="M64,108 C110,108 144,94 188,96 C214,97 224,110 214,119 C205,126 193,120 194,112" stroke="#4c979c" stroke-width="4.2" opacity="0.88"/>
+    <path d="M32,46 C62,46 86,34 118,35" stroke="#85bfc1" stroke-width="2.6" opacity="0.75"/>
+    <path d="M124,78 C154,75 184,78 214,82" stroke="#9ed0d1" stroke-width="2.2" opacity="0.8"/>
+  </g>
+
+  <!-- Flowing coastal ocean currents -->
+  <path d="M16,136 C64,112 118,120 166,136 C206,149 238,134 266,124 L266,168 L16,168 Z" fill="url(#swell1)" opacity="0.72"/>
+  <path d="M12,150 C58,126 114,138 164,152 C206,163 238,148 268,140 L268,174 L12,174 Z" fill="url(#swell2)"/>
+
+  <!-- Water flow ribbons -->
+  <path d="M30,137 C72,120 116,126 156,140" fill="none" stroke="#f0f9f8" stroke-width="2.6" stroke-linecap="round" opacity="0.82"/>
+  <path d="M150,153 C192,160 226,152 256,142" fill="none" stroke="#c9e8e7" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+  <path d="M46,161 C88,150 128,155 166,164" fill="none" stroke="#9bd0d1" stroke-width="2" stroke-linecap="round" opacity="0.62"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" aria-hidden="true">
+  <defs>
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b8b96"/>
+      <stop offset="55%" stop-color="#3c606d"/>
+      <stop offset="100%" stop-color="#1e424f"/>
+    </linearGradient>
+    <linearGradient id="waveBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5ca1a6"/>
+      <stop offset="100%" stop-color="#286e75"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d5e66"/>
+      <stop offset="100%" stop-color="#0f3d48"/>
+    </linearGradient>
+    <radialGradient id="boltGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe58c" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#ffe58c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Soft atmospheric wash -->
+  <ellipse cx="140" cy="96" rx="116" ry="58" fill="#dceced" opacity="0.55"/>
+
+  <!-- Lightning glow -->
+  <circle cx="142" cy="100" r="36" fill="url(#boltGlow)"/>
+
+  <!-- Slanted rain drops -->
+  <g stroke="#4f7b86" stroke-width="2.2" stroke-linecap="round" opacity="0.65">
+    <line x1="88" y1="92" x2="81" y2="112"/>
+    <line x1="104" y1="96" x2="96" y2="120"/>
+    <line x1="118" y1="92" x2="112" y2="110"/>
+    <line x1="164" y1="92" x2="158" y2="112"/>
+    <line x1="180" y1="96" x2="172" y2="120"/>
+    <line x1="196" y1="92" x2="190" y2="110"/>
+  </g>
+
+  <!-- Storm cloud -->
+  <g>
+    <path d="M74,88 C58,88 48,76 50,62 C52,49 64,41 78,43 C84,26 102,16 122,19 C132,10 152,10 164,21 C182,19 198,30 202,46 C217,46 228,58 226,72 C224,83 214,88 202,88 Z" fill="url(#cloudGrad)"/>
+    <path d="M84,48 C96,30 120,24 140,30 C152,22 174,25 186,39" fill="none" stroke="#9db9c1" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- Crisp golden lightning bolt -->
+  <polygon points="146,72 130,104 142,104 134,132 158,95 145,95" fill="#f2bd41" stroke="#b97b18" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Choppy ocean swells -->
+  <path d="M18,144 C48,122 86,122 114,140 C142,122 178,120 208,139 C228,128 248,130 264,142 L264,166 L18,166 Z" fill="url(#waveBack)" opacity="0.78"/>
+  <path d="M12,156 C44,134 88,138 118,154 C150,132 192,136 226,154 C242,146 256,148 268,156 L268,172 L12,172 Z" fill="url(#waveFront)"/>
+  <!-- Foam crests -->
+  <path d="M38,143 C58,134 78,135 96,144" fill="none" stroke="#eef8f7" stroke-width="2.4" stroke-linecap="round" opacity="0.82"/>
+  <path d="M148,141 C168,132 190,134 210,144" fill="none" stroke="#eef8f7" stroke-width="2.4" stroke-linecap="round" opacity="0.82"/>
+  <path d="M74,161 C106,153 138,154 170,162" fill="none" stroke="#bfe0e0" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+</svg>

@@ -3,240 +3,557 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Watts Compass</title>
-  <meta name="description" content="Four simple questions for meeting life with less resistance and more presence.">
+  <title>The Watts Compass — Learning How to Sail</title>
+  <meta name="description" content="You are not trying to control the sea. You are learning how to sail. A daily four-point compass and morning-to-evening reflection guide for moving from forcing to cooperating.">
+  <meta property="og:title" content="The Watts Compass">
+  <meta property="og:description" content="You are not trying to control the sea. You are learning how to sail. Values are your North Star.">
+  <meta property="og:image" content="assets/watts-compass-poster.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header" aria-label="Primary">
-    <a class="brand" href="#top" aria-label="The Watts Compass home">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span>The Watts Compass</span>
-    </a>
-    <nav class="nav-links" aria-label="Page sections">
-      <a href="#compass">Compass</a>
-      <a href="#daily">Daily rhythm</a>
-      <a href="#card">Print card</a>
-    </nav>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="The Watts Compass home">
+        <svg class="brand-rose" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.45"/>
+          <polygon points="20,4 23,17 20,20 17,17" fill="currentColor"/>
+          <polygon points="20,36 17,23 20,20 23,23" fill="currentColor" opacity="0.42"/>
+          <polygon points="36,20 23,23 20,20 23,17" fill="currentColor" opacity="0.72"/>
+          <polygon points="4,20 17,17 20,20 17,23" fill="currentColor" opacity="0.42"/>
+          <circle cx="20" cy="20" r="3" fill="#d69b3a"/>
+        </svg>
+        <span class="brand-name">The Watts Compass</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#compass">Compass</a>
+        <a href="#pillars">Four Points</a>
+        <a href="#journal">Daily Journal</a>
+        <a href="#poster">Print &amp; Poster</a>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero section-shell" aria-labelledby="hero-title">
-      <img class="hero-art" src="river-watercolor.png" alt="Pale watercolor river flowing through soft green hills.">
-      <div class="hero-copy">
-        <p class="eyebrow">Inspired by Alan Watts</p>
-        <h1 id="hero-title">The Watts Compass</h1>
-        <p class="hero-subtitle">Four simple questions for meeting life with less resistance and more presence.</p>
-        <p class="hero-body">When life feels like pushing, forcing, and bracing, the compass gives you a softer way to orient. Notice what you cannot control. Move with the current already here. Let the day teach you. Then contribute where you are.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#compass">Use the compass</a>
-          <a class="button secondary" href="#card">Print the daily card</a>
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img class="hero-art" src="assets/hero-seascape.svg" alt="">
+      </div>
+
+      <div class="section-shell hero-inner">
+        <div class="hero-ornament" aria-hidden="true">
+          <svg class="hero-rose-svg" viewBox="0 0 180 180">
+            <circle cx="90" cy="90" r="62" fill="#fffdf8" fill-opacity="0.76" stroke="#184754" stroke-width="1.6"/>
+            <circle cx="90" cy="90" r="54" fill="none" stroke="#1d5e66" stroke-width="1" stroke-dasharray="2 3"/>
+            <circle cx="90" cy="90" r="42" fill="none" stroke="#c98f32" stroke-width="0.9" opacity="0.7"/>
+            <!-- Diagonal points -->
+            <polygon points="128,52 98,90 90,90 90,82" fill="#8bb9bc"/>
+            <polygon points="52,128 82,90 90,90 90,98" fill="#8bb9bc"/>
+            <polygon points="52,52 90,82 90,90 82,90" fill="#2e7078"/>
+            <polygon points="128,128 90,98 90,90 98,90" fill="#2e7078"/>
+            <!-- Cardinal points -->
+            <polygon points="90,26 98,82 90,90" fill="#0f3443"/>
+            <polygon points="90,26 82,82 90,90" fill="#2b6e76"/>
+            <polygon points="90,154 98,98 90,90" fill="#2b6e76"/>
+            <polygon points="90,154 82,98 90,90" fill="#0f3443"/>
+            <polygon points="154,90 98,82 90,90" fill="#0f3443"/>
+            <polygon points="154,90 98,98 90,90" fill="#2b6e76"/>
+            <polygon points="26,90 82,82 90,90" fill="#2b6e76"/>
+            <polygon points="26,90 82,98 90,90" fill="#0f3443"/>
+            <!-- Brass hub -->
+            <circle cx="90" cy="90" r="9.5" fill="#f3c96b" stroke="#0f3443" stroke-width="1.6"/>
+            <circle cx="90" cy="90" r="3.5" fill="#fff9e3"/>
+            <!-- Cardinal Letters -->
+            <text x="90" y="18" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="16" font-weight="700" fill="#0f3443">N</text>
+            <text x="90" y="174" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="16" font-weight="700" fill="#0f3443">S</text>
+            <text x="169" y="96" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="16" font-weight="700" fill="#0f3443">E</text>
+            <text x="11" y="96" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="16" font-weight="700" fill="#0f3443">W</text>
+          </svg>
+        </div>
+
+        <div class="hero-content">
+          <div class="title-prefix" aria-hidden="true">
+            <span class="rule-line"></span>
+            <span>The</span>
+            <span class="rule-line"></span>
+          </div>
+          <h1 id="hero-title"><span class="sr-only">The </span>Watts Compass</h1>
+          <p class="hero-subtitle">You are not trying to control the sea.<br>You are learning how to sail.</p>
+
+          <div class="north-star-pill">
+            <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 1.5 L14.4 9.2 L22.5 12 L14.4 14.8 L12 22.5 L9.6 14.8 L1.5 12 L9.6 9.2 Z" fill="currentColor"/>
+              <path d="M12 5.5 L13.4 10.6 L18.5 12 L13.4 13.4 L12 18.5 L10.6 13.4 L5.5 12 L10.6 10.6 Z" fill="#fff8df"/>
+            </svg>
+            <span>Values are your North Star.</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#compass">Explore the compass</a>
+            <a class="button secondary" href="#poster">Print card or save poster</a>
+          </div>
         </div>
       </div>
-      <aside class="hero-card" aria-label="The four compass questions">
-        <p class="card-kicker">The four questions</p>
-        <ol>
-          <li><span>Control</span><small>What can I release?</small></li>
-          <li><span>Current</span><small>How can I move with this?</small></li>
-          <li><span>Teaching</span><small>What is this showing me?</small></li>
-          <li><span>Belonging</span><small>How can I contribute?</small></li>
-        </ol>
-      </aside>
+
+      <div class="hero-tagline-bar">
+        <div class="section-shell tagline-inner">
+          <span class="gold-rule" aria-hidden="true"></span>
+          <p>A daily way to move from forcing to cooperating.</p>
+          <span class="gold-rule" aria-hidden="true"></span>
+        </div>
+      </div>
     </section>
 
-    <section id="compass" class="section-shell compass-section" aria-labelledby="compass-title">
+    <!-- Section 1: Interactive Compass -->
+    <section id="compass" class="section-shell section-block compass-section" aria-labelledby="compass-title">
       <div class="section-heading">
-        <p class="eyebrow">Start here</p>
+        <p class="eyebrow">Orient to the moment</p>
         <h2 id="compass-title">Ask one question at a time.</h2>
-        <p>You do not need to solve your whole life. Start with the question that fits the moment.</p>
+        <p class="section-lead">You do not need to solve the whole voyage. Choose the bearing that fits the water you are in right now.</p>
       </div>
 
-      <div class="compass-layout">
-        <div class="compass-map" aria-label="Choose a compass question">
-          <button class="compass-point is-active" type="button" data-compass="control">
-            <span class="point-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M6 12c3.5-1.2 6-3.7 7.7-7.5 2.2 5.2.7 10.6-3.7 14.8M5 18c4.5.8 8.3-.3 11.5-3.3"/></svg>
-            </span>
-            <strong>Control</strong>
-            <small>What can I release?</small>
-          </button>
-          <button class="compass-point" type="button" data-compass="current">
-            <span class="point-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M3 8c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 14c3 0 3-2 6-2s3 2 6 2 3-2 6-2M3 20c3 0 3-2 6-2s3 2 6 2 3-2 6-2"/></svg>
-            </span>
-            <strong>Current</strong>
-            <small>How can I move with this?</small>
-          </button>
-          <button class="compass-point" type="button" data-compass="teaching">
-            <span class="point-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M5 5.5c2.7 0 4.8.5 7 2v12c-2.2-1.5-4.3-2-7-2v-12ZM19 5.5c-2.7 0-4.8.5-7 2v12c2.2-1.5 4.3-2 7-2v-12Z"/></svg>
-            </span>
-            <strong>Teaching</strong>
-            <small>What is this showing me?</small>
-          </button>
-          <button class="compass-point" type="button" data-compass="belonging">
-            <span class="point-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5.5 20a4.5 4.5 0 0 1 13 0M5 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM1.5 20a3.8 3.8 0 0 1 5.2-3.6M19 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM22.5 20a3.8 3.8 0 0 0-5.2-3.6"/></svg>
-            </span>
-            <strong>Belonging</strong>
-            <small>How can I contribute?</small>
-          </button>
+      <div class="compass-stage">
+        <div class="compass-dial-wrap">
+          <div class="compass-rose-stage">
+            <!-- Center Brass Dial SVG -->
+            <div class="dial-face" aria-hidden="true">
+              <svg class="dial-svg" viewBox="0 0 300 300">
+                <defs>
+                  <radialGradient id="dialBg" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#fffdf8"/>
+                    <stop offset="78%" stop-color="#f6efe0"/>
+                    <stop offset="100%" stop-color="#e5d7bd"/>
+                  </radialGradient>
+                </defs>
+                <circle cx="150" cy="150" r="136" fill="url(#dialBg)" stroke="#1d5e66" stroke-width="2"/>
+                <circle cx="150" cy="150" r="124" fill="none" stroke="#c98f32" stroke-width="1.2" stroke-dasharray="2 5"/>
+                <circle cx="150" cy="150" r="96" fill="none" stroke="#1d5e66" stroke-width="1" opacity="0.3"/>
+                <circle cx="150" cy="150" r="52" fill="none" stroke="#1d5e66" stroke-width="0.9" opacity="0.22"/>
+                <!-- Crosshairs & diagonals -->
+                <line x1="150" y1="26" x2="150" y2="274" stroke="#1d5e66" stroke-width="1" opacity="0.25"/>
+                <line x1="26" y1="150" x2="274" y2="150" stroke="#1d5e66" stroke-width="1" opacity="0.25"/>
+                <line x1="62" y1="62" x2="238" y2="238" stroke="#c98f32" stroke-width="0.9" opacity="0.32"/>
+                <line x1="238" y1="62" x2="62" y2="238" stroke="#c98f32" stroke-width="0.9" opacity="0.32"/>
+                <!-- Subtle rose star behind needle -->
+                <polygon points="150,52 162,138 150,150 138,138" fill="#1d5e66" opacity="0.16"/>
+                <polygon points="150,248 162,162 150,150 138,162" fill="#1d5e66" opacity="0.16"/>
+                <polygon points="248,150 162,162 150,150 162,138" fill="#1d5e66" opacity="0.16"/>
+                <polygon points="52,150 138,162 150,150 138,138" fill="#1d5e66" opacity="0.16"/>
+                <!-- Rotating Brass Needle -->
+                <g class="compass-needle" id="compass-needle">
+                  <polygon points="150,40 161,150 150,162 139,150" fill="#0f3443"/>
+                  <polygon points="150,40 161,150 150,150" fill="#1d5e66"/>
+                  <polygon points="150,260 160,150 150,138 140,150" fill="#c7b595"/>
+                  <polygon points="150,58 154,142 146,142" fill="#e5b34c"/>
+                  <circle cx="150" cy="150" r="14" fill="#d9a03b" stroke="#0f3443" stroke-width="2"/>
+                  <circle cx="150" cy="150" r="5" fill="#fff9e6"/>
+                </g>
+              </svg>
+            </div>
+
+            <!-- 4 Accessible Cardinal Bearing Tabs -->
+            <div class="bearing-tabs" role="tablist" aria-label="Compass bearings">
+              <button class="bearing-btn pos-north is-active" type="button" role="tab" id="tab-control" aria-selected="true" aria-controls="bearing-panel" data-bearing="control" data-angle="0">
+                <span class="bearing-num">1</span>
+                <span class="bearing-label">
+                  <span class="bearing-title">Control</span>
+                  <span class="bearing-cue">Release the grip</span>
+                </span>
+              </button>
+
+              <button class="bearing-btn pos-east" type="button" role="tab" id="tab-current" aria-selected="false" aria-controls="bearing-panel" tabindex="-1" data-bearing="current" data-angle="90">
+                <span class="bearing-num">2</span>
+                <span class="bearing-label">
+                  <span class="bearing-title">Current</span>
+                  <span class="bearing-cue">Sail with reality</span>
+                </span>
+              </button>
+
+              <button class="bearing-btn pos-south" type="button" role="tab" id="tab-teaching" aria-selected="false" aria-controls="bearing-panel" tabindex="-1" data-bearing="teaching" data-angle="180">
+                <span class="bearing-num">3</span>
+                <span class="bearing-label">
+                  <span class="bearing-title">Teaching</span>
+                  <span class="bearing-cue">Read the water</span>
+                </span>
+              </button>
+
+              <button class="bearing-btn pos-west" type="button" role="tab" id="tab-belonging" aria-selected="false" aria-controls="bearing-panel" tabindex="-1" data-bearing="belonging" data-angle="270">
+                <span class="bearing-num">4</span>
+                <span class="bearing-label">
+                  <span class="bearing-title">Belonging</span>
+                  <span class="bearing-cue">Join the fleet</span>
+                </span>
+              </button>
+            </div>
+          </div>
         </div>
 
-        <article class="active-card" aria-live="polite">
-          <p class="card-kicker" id="active-kicker">Control</p>
-          <h3 id="active-question">What am I trying to control that I do not actually control?</h3>
-          <p id="active-meaning">Release the imaginary levers. Save your energy for the choices that are really yours.</p>
-          <dl>
+        <!-- Active Bearing Detail Card -->
+        <article class="bearing-panel" id="bearing-panel" role="tabpanel" aria-labelledby="tab-control" aria-live="polite">
+          <div class="bearing-panel-head">
+            <span class="panel-badge" id="active-badge">01 · Control</span>
+            <span class="panel-direction" id="active-direction">North bearing</span>
+          </div>
+          <h3 class="panel-question" id="active-question">What am I trying to control that belongs to the sea?</h3>
+          <p class="panel-explanation" id="active-explanation">Let go of the weather, other people, timing, and outcomes. Save your energy for what you can actually steer.</p>
+
+          <div class="panel-microtip">
+            <span class="microtip-kicker">Micro-Tip</span>
+            <p class="microtip-quote" id="active-microtip">Notice the demand. Release the grip.</p>
+          </div>
+
+          <dl class="panel-guidance">
             <div>
-              <dt>Use it when</dt>
-              <dd id="active-when">You are tense, looping, bracing, arguing with reality, or trying to force an outcome.</dd>
+              <dt>When the wind picks up</dt>
+              <dd id="active-when">You feel tense, bracing, looping on an outcome, or arguing with weather you cannot change.</dd>
             </div>
             <div>
-              <dt>Tiny practice</dt>
-              <dd id="active-practice">Name one thing outside your control. Then name one next action that is inside your control.</dd>
+              <dt>One small trim of the sail</dt>
+              <dd id="active-practice">Name one thing that belongs to the sea. Then name one small action that is truly at your helm.</dd>
             </div>
           </dl>
         </article>
       </div>
     </section>
 
-    <section class="section-shell flow-section" aria-labelledby="flow-title">
-      <div class="paper-panel split-panel">
-        <div>
-          <p class="eyebrow">How it works</p>
-          <h2 id="flow-title">Less resistance. More participation.</h2>
-          <p>The compass is not about becoming passive. It is about seeing clearly. First, stop spending energy on what cannot be forced. Then notice where life is already moving. Let each event teach you something. Finally, act as someone who belongs to the whole situation.</p>
-        </div>
-        <div class="flow-list" aria-label="Four benefits">
-          <div><span>01</span><strong>Control saves energy.</strong></div>
-          <div><span>02</span><strong>Current finds momentum.</strong></div>
-          <div><span>03</span><strong>Teaching turns experience into wisdom.</strong></div>
-          <div><span>04</span><strong>Belonging turns wisdom into care.</strong></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-shell question-river" aria-label="The four compass directions">
-      <article class="question-strip" id="control">
-        <span class="strip-number">01</span>
-        <div>
-          <p class="card-kicker">Control</p>
-          <h2>What am I trying to control that I do not actually control?</h2>
-        </div>
-        <p>Release the imaginary levers. Name what is outside your control, then choose one action that is actually yours.</p>
-      </article>
-      <article class="question-strip" id="current">
-        <span class="strip-number">02</span>
-        <div>
-          <p class="card-kicker">Current</p>
-          <h2>How can I cooperate with the current instead of fight it?</h2>
-        </div>
-        <p>Look for where life already has motion. Follow the open door for one small step.</p>
-      </article>
-      <article class="question-strip" id="teaching">
-        <span class="strip-number">03</span>
-        <div>
-          <p class="card-kicker">Teaching</p>
-          <h2>What is life trying to teach me today?</h2>
-        </div>
-        <p>Curiosity turns friction into information. Try: "This may be training me in..."</p>
-      </article>
-      <article class="question-strip" id="belonging">
-        <span class="strip-number">04</span>
-        <div>
-          <p class="card-kicker">Belonging</p>
-          <h2>How can I contribute here, as part of the whole?</h2>
-        </div>
-        <p>Offer one useful thing: attention, honesty, patience, help, repair, or encouragement.</p>
-      </article>
-    </section>
-
-    <section id="daily" class="section-shell daily-section" aria-labelledby="daily-title">
+    <!-- Section 2: The Four Points (Poster Reference Layout) -->
+    <section id="pillars" class="section-shell section-block pillars-section" aria-labelledby="pillars-title">
       <div class="section-heading">
-        <p class="eyebrow">Daily rhythm</p>
-        <h2 id="daily-title">Use it in three small moments.</h2>
+        <p class="eyebrow">The four points</p>
+        <h2 id="pillars-title">From forcing to cooperating.</h2>
+        <p class="section-lead">Four steady bearings for meeting any day with clear sight, loose hands, and useful action.</p>
       </div>
-      <div class="rhythm-grid">
-        <article>
-          <span class="sun-icon" aria-hidden="true"></span>
-          <h3>Morning</h3>
-          <p>Set your direction.</p>
-          <strong>Which question do I want to carry today?</strong>
+
+      <div class="pillar-stack">
+        <!-- 1. Control -->
+        <article class="pillar-card" id="control">
+          <div class="pillar-visual">
+            <div class="pillar-header">
+              <span class="pillar-number" aria-hidden="true">1</span>
+              <h3>Control</h3>
+            </div>
+            <img class="pillar-art" src="assets/art-control.svg" alt="Storm cloud with lightning bolt above rolling ocean waves." width="280" height="180">
+          </div>
+
+          <div class="pillar-col pillar-question-col">
+            <div class="col-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 L14.2 9.4 L21.5 12 L14.2 14.6 L12 21.5 L9.8 14.6 L2.5 12 L9.8 9.4 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              <span>Question</span>
+            </div>
+            <p class="pillar-question">What am I trying to control that belongs to the sea?</p>
+          </div>
+
+          <div class="pillar-col pillar-explain-col">
+            <div class="col-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5.5" r="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.7 V19.5 M8 11 H16 M5.5 15.5 C5.5 18.8 8.4 20.5 12 20.5 C15.6 20.5 18.5 18.8 18.5 15.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <span>Explanation</span>
+            </div>
+            <p class="pillar-explanation">Let go of the weather, other people, timing, and outcomes. Save your energy for what you can actually steer.</p>
+          </div>
+
+          <div class="pillar-microtip">
+            <span class="microtip-kicker">Micro-Tip</span>
+            <p>Notice the demand. Release the grip.</p>
+          </div>
         </article>
-        <article>
-          <span class="day-icon" aria-hidden="true"></span>
-          <h3>Midday</h3>
-          <p>Return to the moment.</p>
-          <strong>Which question would soften this situation?</strong>
+
+        <!-- 2. Current -->
+        <article class="pillar-card" id="current">
+          <div class="pillar-visual">
+            <div class="pillar-header">
+              <span class="pillar-number" aria-hidden="true">2</span>
+              <h3>Current</h3>
+            </div>
+            <img class="pillar-art" src="assets/art-current.svg" alt="Sweeping coastal wind swirls gliding over flowing teal ocean swells." width="280" height="180">
+          </div>
+
+          <div class="pillar-col pillar-question-col">
+            <div class="col-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 H16.5 C18.5 9.5 19.5 8 19.5 6.8 C19.5 5.3 18.2 4.3 16.8 4.8 M3 13.5 H19.5 C21 13.5 21.8 14.8 21.2 16.2 C20.6 17.5 18.9 17.8 17.8 16.9 M3 17.5 H12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <span>Question</span>
+            </div>
+            <p class="pillar-question">Given the conditions that actually exist, how can I sail with them?</p>
+          </div>
+
+          <div class="pillar-col pillar-explain-col">
+            <div class="col-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 L12 16.5 M12 4.5 L18.5 15.5 H12 M11.5 6.5 L6.5 15.5 H11.5 M4.5 18 H19.5 L17.8 20.5 H6.2 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Explanation</span>
+            </div>
+            <p class="pillar-explanation">Work with reality instead of arguing with it. Read the wind, trim the sails, and tack when the direct route is blocked.</p>
+          </div>
+
+          <div class="pillar-microtip">
+            <span class="microtip-kicker">Micro-Tip</span>
+            <p>Cooperate with the current.</p>
+          </div>
         </article>
-        <article>
-          <span class="moon-icon" aria-hidden="true"></span>
-          <h3>Evening</h3>
-          <p>Gather the lesson.</p>
-          <strong>How did I move through the four questions, in light of my values?</strong>
+
+        <!-- 3. Teaching -->
+        <article class="pillar-card" id="teaching">
+          <div class="pillar-visual">
+            <div class="pillar-header">
+              <span class="pillar-number" aria-hidden="true">3</span>
+              <h3>Teaching</h3>
+            </div>
+            <img class="pillar-art" src="assets/art-teaching.svg" alt="Warm glowing nautical lantern resting on coastal rocks beside calm sea water." width="280" height="180">
+          </div>
+
+          <div class="pillar-col pillar-question-col">
+            <div class="col-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6 C6.5 5.5 9.5 6.3 12 8 C14.5 6.3 17.5 5.5 20.5 6 V18.5 C17.5 18 14.5 18.6 12 20 C9.5 18.6 6.5 18 3.5 18.5 Z M12 8 V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              <span>Question</span>
+            </div>
+            <p class="pillar-question">What is the sea showing me today?</p>
+          </div>
+
+          <div class="pillar-col pillar-explain-col">
+            <div class="col-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9 C5.5 7 8.5 7 11 9 C13.5 11 16.5 11 21 9 M3 14.5 C5.5 12.5 8.5 12.5 11 14.5 C13.5 16.5 16.5 16.5 21 14.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <span>Explanation</span>
+            </div>
+            <p class="pillar-explanation">Treat friction as feedback. Read the water and ask what this moment reveals about your assumptions, habits, or conditions.</p>
+          </div>
+
+          <div class="pillar-microtip">
+            <span class="microtip-kicker">Micro-Tip</span>
+            <p>Let resistance become information.</p>
+          </div>
+        </article>
+
+        <!-- 4. Belonging -->
+        <article class="pillar-card" id="belonging">
+          <div class="pillar-visual">
+            <div class="pillar-header">
+              <span class="pillar-number" aria-hidden="true">4</span>
+              <h3>Belonging</h3>
+            </div>
+            <img class="pillar-art" src="assets/art-belonging.svg" alt="Three cream-sailed sailboats gliding together in formation across calm coastal water." width="280" height="180">
+          </div>
+
+          <div class="pillar-col pillar-question-col">
+            <div class="col-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 19 C7 15.8 9.2 14 12 14 C14.8 14 17 15.8 17 19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="5.8" cy="10" r="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2.5 19 C2.5 16.8 3.9 15.5 5.8 15.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="18.2" cy="10" r="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M21.5 19 C21.5 16.8 20.1 15.5 18.2 15.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <span>Question</span>
+            </div>
+            <p class="pillar-question">How can I contribute as part of the whole fleet?</p>
+          </div>
+
+          <div class="pillar-col pillar-explain-col">
+            <div class="col-kicker">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5 L7.5 8.5 C8.6 7.4 10.4 7.4 11.5 8.5 L12 9 L12.5 8.5 C13.6 7.4 15.4 7.4 16.5 8.5 L20.5 12.5 M7.5 15 L10.5 18 C11.3 18.8 12.7 18.8 13.5 18 L18.5 13 M5.5 13.5 L8.5 16.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Explanation</span>
+            </div>
+            <p class="pillar-explanation">You are not sailing alone. Help the crew, leave a good wake, and make the shared voyage better.</p>
+          </div>
+
+          <div class="pillar-microtip">
+            <span class="microtip-kicker">Micro-Tip</span>
+            <p>Participate, don't isolate.</p>
+          </div>
         </article>
       </div>
+
+      <!-- Concise synthesis strip -->
+      <ol class="synthesis-ribbon" aria-label="How the four points work together">
+        <li><span class="ribbon-num">01</span><span>Control saves energy.</span></li>
+        <li><span class="ribbon-num">02</span><span>Current finds momentum.</span></li>
+        <li><span class="ribbon-num">03</span><span>Teaching turns friction into wisdom.</span></li>
+        <li><span class="ribbon-num">04</span><span>Belonging turns wisdom into care.</span></li>
+      </ol>
     </section>
 
-    <section class="section-shell reflection-section" aria-labelledby="values-title">
-      <div class="paper-panel reflection-panel">
-        <div>
-          <p class="eyebrow">Values anchor</p>
-          <h2 id="values-title">The current is not conformity.</h2>
-          <p>Moving with life does not mean drifting into whatever is easiest. Your values still matter. They help you tell the difference between wise cooperation and quiet self-betrayal.</p>
+    <!-- Section 3: Daily Journal -->
+    <section id="journal" class="section-shell section-block journal-section" aria-labelledby="journal-title">
+      <div class="journal-card">
+        <div class="journal-banner">
+          <h2 id="journal-title">Daily Journal</h2>
         </div>
-        <blockquote>
-          What would it look like to move with this moment while still honoring what matters most?
-        </blockquote>
-      </div>
-      <div class="forget-note">
-        <h2>Forgetting is part of the practice.</h2>
-        <p>You will forget the compass. You will grip, force, resist, and replay old patterns. That is not failure. The moment you notice, the practice has already restarted.</p>
-        <p class="prompt-line">What did I learn after I forgot?</p>
+
+        <div class="journal-body">
+          <div class="journal-col journal-morning">
+            <div class="journal-time-head">
+              <svg class="time-icon sun-glyph" viewBox="0 0 44 28" aria-hidden="true">
+                <path d="M11 23 A11 11 0 0 1 33 23" fill="#f5c65c" stroke="#c88c28" stroke-width="1.6"/>
+                <line x1="4" y1="23" x2="40" y2="23" stroke="#c88c28" stroke-width="1.8" stroke-linecap="round"/>
+                <g stroke="#d49934" stroke-width="1.8" stroke-linecap="round">
+                  <line x1="22" y1="3" x2="22" y2="8"/>
+                  <line x1="12" y1="6.5" x2="15" y2="10.5"/>
+                  <line x1="32" y1="6.5" x2="29" y2="10.5"/>
+                  <line x1="5.5" y1="14.5" x2="9.8" y2="16.2"/>
+                  <line x1="38.5" y1="14.5" x2="34.2" y2="16.2"/>
+                </g>
+              </svg>
+              <h3>Morning</h3>
+            </div>
+            <ul class="journal-list">
+              <li><span class="check-box" aria-hidden="true"></span><span>What weather am I sailing into today?</span></li>
+              <li><span class="check-box" aria-hidden="true"></span><span>Where might I need to tack rather than force?</span></li>
+              <li><span class="check-box" aria-hidden="true"></span><span>How can I be useful?</span></li>
+            </ul>
+          </div>
+
+          <div class="journal-centerpiece" aria-hidden="true">
+            <img src="assets/art-journal-lantern.svg" alt="" width="240" height="240">
+          </div>
+
+          <div class="journal-col journal-evening">
+            <div class="journal-time-head">
+              <svg class="time-icon moon-glyph" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M21 6.5 A10.5 10.5 0 1 0 26.5 22.8 A8.2 8.2 0 1 1 21 6.5 Z" fill="#e8b64c" stroke="#c08624" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+              <h3>Evening</h3>
+            </div>
+            <ul class="journal-list">
+              <li><span class="check-box" aria-hidden="true"></span><span>Where did I fight the wind?</span></li>
+              <li><span class="check-box" aria-hidden="true"></span><span>Where did I sail with it?</span></li>
+              <li><span class="check-box" aria-hidden="true"></span><span>What did the sea teach me?</span></li>
+              <li><span class="check-box" aria-hidden="true"></span><span>Did I navigate by my stars?</span></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="card" class="section-shell print-section" aria-labelledby="card-title">
+    <!-- Section 4: Two Anchors for Rough Water -->
+    <section id="anchors" class="section-shell section-block anchors-section" aria-label="Guiding principles for rough water">
+      <div class="anchors-grid">
+        <article class="anchor-card">
+          <p class="eyebrow">North Star</p>
+          <h2>Sailing with the current is not drifting.</h2>
+          <p>Moving with reality does not mean surrendering what matters most. Your values tell the difference between wise tacking and quiet self-betrayal.</p>
+          <blockquote>How can I sail with these conditions while still navigating by my stars?</blockquote>
+        </article>
+
+        <article class="anchor-card">
+          <p class="eyebrow">Steady return</p>
+          <h2>Forgetting is part of the voyage.</h2>
+          <p>You will grip, brace, and fight the weather. Every sailor does. That is not failure. The moment you notice the demand, your hand is already back on the tiller.</p>
+          <blockquote>What did the sea show me once I noticed?</blockquote>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 5: Printable Daily Card & Illustrated Poster -->
+    <section id="poster" class="section-shell section-block poster-section" aria-labelledby="poster-title">
       <div class="section-heading">
         <p class="eyebrow">Keep nearby</p>
-        <h2 id="card-title">Print the daily card.</h2>
-        <p>Read it in the morning. Return to it during the day. Review it at night.</p>
+        <h2 id="poster-title">Print the card or save the poster.</h2>
+        <p class="section-lead">Keep a copy on your desk, inside a journal, or on your phone. One sincere question is enough to shift the whole day.</p>
       </div>
 
-      <div class="print-layout">
-        <article class="daily-card" id="daily-card" aria-label="Printable Watts Compass daily card">
-          <div class="daily-card-header">
-            <p class="card-kicker">Daily practice</p>
-            <h2>The Watts Compass</h2>
+      <div class="poster-layout">
+        <!-- Printable Single-Page Daily Card -->
+        <div class="printable-column">
+          <article class="daily-card" id="printable-card" aria-label="Printable Watts Compass daily card">
+            <header class="daily-card-top">
+              <div>
+                <p class="card-kicker">Daily reference card</p>
+                <h3>The Watts Compass</h3>
+                <p class="daily-card-sub">You are not trying to control the sea. You are learning how to sail.</p>
+              </div>
+              <span class="daily-card-star">Values are your North Star.</span>
+            </header>
+
+            <ol class="card-points">
+              <li>
+                <div class="card-point-head"><span class="card-point-num">1</span><strong>Control</strong></div>
+                <p class="card-point-q">What am I trying to control that belongs to the sea?</p>
+                <p class="card-point-tip">Notice the demand. Release the grip.</p>
+              </li>
+              <li>
+                <div class="card-point-head"><span class="card-point-num">2</span><strong>Current</strong></div>
+                <p class="card-point-q">Given the conditions that actually exist, how can I sail with them?</p>
+                <p class="card-point-tip">Cooperate with the current.</p>
+              </li>
+              <li>
+                <div class="card-point-head"><span class="card-point-num">3</span><strong>Teaching</strong></div>
+                <p class="card-point-q">What is the sea showing me today?</p>
+                <p class="card-point-tip">Let resistance become information.</p>
+              </li>
+              <li>
+                <div class="card-point-head"><span class="card-point-num">4</span><strong>Belonging</strong></div>
+                <p class="card-point-q">How can I contribute as part of the whole fleet?</p>
+                <p class="card-point-tip">Participate, don't isolate.</p>
+              </li>
+            </ol>
+
+            <div class="card-journal-grid">
+              <div>
+                <h4>Morning</h4>
+                <ul>
+                  <li>What weather am I sailing into today?</li>
+                  <li>Where might I need to tack rather than force?</li>
+                  <li>How can I be useful?</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Evening</h4>
+                <ul>
+                  <li>Where did I fight the wind?</li>
+                  <li>Where did I sail with it?</li>
+                  <li>What did the sea teach me?</li>
+                  <li>Did I navigate by my stars?</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <div class="card-actions">
+            <button class="button primary" type="button" id="print-button">Print daily card</button>
+            <p class="action-hint">Formats neatly onto a single page with crisp print contrast.</p>
           </div>
-          <ol class="card-questions">
-            <li><strong>Control</strong><span>What am I trying to control that I do not actually control?</span></li>
-            <li><strong>Current</strong><span>How can I cooperate with the current instead of fight it?</span></li>
-            <li><strong>Teaching</strong><span>What is life trying to teach me today?</span></li>
-            <li><strong>Belonging</strong><span>How can I contribute here, as part of the whole?</span></li>
-          </ol>
-          <div class="journal-prompt">
-            <strong>Tonight</strong>
-            <p>How did I move through these four today, in light of my values?</p>
-          </div>
-        </article>
-        <div class="print-copy">
-          <h3>A small card. A big shift.</h3>
-          <p>Use the card as a reminder, not a rulebook. One sincere question is enough to change the shape of a moment.</p>
-          <button class="button primary" type="button" id="print-button">Print daily card</button>
         </div>
+
+        <!-- Original Illustrated Poster Reference -->
+        <aside class="poster-showcase" aria-label="Illustrated Watts Compass poster">
+          <button class="poster-frame" type="button" id="open-poster-modal" aria-label="View The Watts Compass poster full size">
+            <picture>
+              <source srcset="assets/watts-compass-poster.webp" type="image/webp">
+              <img src="assets/watts-compass-poster.jpg" alt="The Watts Compass illustrated poster showing the lighthouse seascape, compass rose, four pillars of Control, Current, Teaching, and Belonging, and the Morning and Evening Daily Journal." width="724" height="1024" loading="lazy">
+            </picture>
+          </button>
+
+          <div class="poster-actions">
+            <a class="button primary" href="assets/watts-compass-poster.jpg" download="the-watts-compass-poster.jpg">Download poster</a>
+            <button class="button secondary" type="button" id="view-poster-button">Open full size</button>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <section class="closing section-shell" aria-label="Closing thought">
-      <p>Do not try to master life. Practice participating in it.</p>
+    <!-- Closing Thought -->
+    <section class="section-shell closing-section" aria-label="Closing thought">
+      <p>Do not try to master the sea. Practice sailing with it.</p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Inspired by themes associated with Alan Watts: acceptance, flow, curiosity, and interconnection.</p>
+    <div class="section-shell footer-inner">
+      <p>Inspired by themes associated with Alan Watts: acceptance, flow, curiosity, and interconnection.</p>
+    </div>
   </footer>
+
+  <!-- Accessible Full-Size Poster Lightbox -->
+  <dialog class="poster-dialog" id="poster-dialog" aria-label="Full-size Watts Compass poster">
+    <div class="dialog-bar">
+      <span class="dialog-title">The Watts Compass</span>
+      <div class="dialog-bar-actions">
+        <a class="button secondary small" href="assets/watts-compass-poster.jpg" download="the-watts-compass-poster.jpg">Download</a>
+        <button class="button primary small" type="button" id="close-poster-modal">Close</button>
+      </div>
+    </div>
+    <div class="dialog-image-wrap">
+      <img src="assets/watts-compass-poster.jpg" alt="Full-size illustrated Watts Compass poster" width="724" height="1024">
+    </div>
+  </dialog>
 
   <script src="script.js"></script>
 </body>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 180" aria-hidden="true">
+  <defs>
+    <linearGradient id="fleetSea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8cc4c6"/>
+      <stop offset="52%" stop-color="#4b949a"/>
+      <stop offset="100%" stop-color="#1e6068"/>
+    </linearGradient>
+    <linearGradient id="creamSail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="100%" stop-color="#e9dbc0"/>
+    </linearGradient>
+    <linearGradient id="shadowSail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7efe0"/>
+      <stop offset="100%" stop-color="#d5c6a8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm coastal sky glow -->
+  <ellipse cx="140" cy="84" rx="118" ry="58" fill="#e7f2f1" opacity="0.62"/>
+
+  <!-- Seabirds -->
+  <g fill="none" stroke="#1c4955" stroke-width="1.8" stroke-linecap="round" opacity="0.65">
+    <path d="M62,48 Q68,42 74,47 Q80,42 86,48"/>
+    <path d="M196,42 Q201,37 206,41 Q211,37 216,42"/>
+  </g>
+
+  <!-- Calm turquoise water -->
+  <path d="M14,128 Q84,120 144,127 Q208,134 266,125 L266,170 L14,170 Z" fill="url(#fleetSea)" opacity="0.86"/>
+  <path d="M14,148 Q90,140 154,148 Q214,154 266,146 L266,172 L14,172 Z" fill="#19555f" opacity="0.62"/>
+
+  <!-- Left sailboat -->
+  <g transform="translate(36, 78)">
+    <line x1="28" y1="8" x2="28" y2="54" stroke="#183e4a" stroke-width="2"/>
+    <path d="M26,12 C15,25 9,38 7,49 L26,49 Z" fill="url(#shadowSail)" stroke="#cbb998" stroke-width="0.8"/>
+    <path d="M30,10 C42,24 48,38 49,49 L30,49 Z" fill="url(#creamSail)" stroke="#cbb998" stroke-width="0.8"/>
+    <path d="M6,53 L52,53 L47,61 C34,64 20,64 10,61 Z" fill="#17404e"/>
+    <path d="M8,64 Q29,67 52,64" fill="none" stroke="#eef8f7" stroke-width="2" stroke-linecap="round" opacity="0.78"/>
+  </g>
+
+  <!-- Right sailboat -->
+  <g transform="translate(186, 80)">
+    <line x1="28" y1="8" x2="28" y2="54" stroke="#183e4a" stroke-width="2"/>
+    <path d="M26,12 C15,25 9,38 7,49 L26,49 Z" fill="url(#shadowSail)" stroke="#cbb998" stroke-width="0.8"/>
+    <path d="M30,10 C42,24 48,38 49,49 L30,49 Z" fill="url(#creamSail)" stroke="#cbb998" stroke-width="0.8"/>
+    <path d="M6,53 L52,53 L47,61 C34,64 20,64 10,61 Z" fill="#17404e"/>
+    <path d="M8,64 Q29,67 52,64" fill="none" stroke="#eef8f7" stroke-width="2" stroke-linecap="round" opacity="0.78"/>
+  </g>
+
+  <!-- Center lead sailboat -->
+  <g transform="translate(96, 40)">
+    <line x1="44" y1="8" x2="44" y2="86" stroke="#143946" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M44,8 L56,12 L44,16 Z" fill="#d79b36"/>
+    <path d="M41,15 C24,38 14,62 11,80 L41,80 Z" fill="url(#shadowSail)" stroke="#cbb998" stroke-width="1"/>
+    <path d="M47,12 C67,36 78,60 80,80 L47,80 Z" fill="url(#creamSail)" stroke="#cbb998" stroke-width="1"/>
+    <path d="M8,86 L82,86 L74,99 C54,104 34,104 16,99 Z" fill="#123846"/>
+    <path d="M11,90 L79,90 L77,94 L13,94 Z" fill="#d9a342"/>
+    <!-- Shared wake -->
+    <path d="M4,103 Q44,109 86,103" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.88"/>
+    <path d="M18,111 Q45,115 74,111" fill="none" stroke="#d5eded" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- Gentle foreground ripple -->
+  <path d="M36,158 Q140,165 244,158" fill="none" stroke="#cce9e8" stroke-width="2" stroke-linecap="round" opacity="0.62"/>
+</svg>

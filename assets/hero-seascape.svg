@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9e0e5"/>
+      <stop offset="38%" stop-color="#e9eff0"/>
+      <stop offset="68%" stop-color="#f9f0dc"/>
+      <stop offset="100%" stop-color="#f4e0b8"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="76%" cy="62%" r="32%">
+      <stop offset="0%" stop-color="#ffefc6" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#f6d186" stop-opacity="0.52"/>
+      <stop offset="72%" stop-color="#f5dfb2" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f5dfb2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c757d"/>
+      <stop offset="34%" stop-color="#1d5d67"/>
+      <stop offset="70%" stop-color="#4d8f94"/>
+      <stop offset="100%" stop-color="#c9e0df"/>
+    </linearGradient>
+    <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf7ef" stop-opacity="0"/>
+      <stop offset="62%" stop-color="#fbf7ef" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#fbf7ef" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="sunShimmer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde49e" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#fde49e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cliffDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c6467"/>
+      <stop offset="55%" stop-color="#28424a"/>
+      <stop offset="100%" stop-color="#16323b"/>
+    </linearGradient>
+    <linearGradient id="cliffLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8b9d96"/>
+      <stop offset="100%" stop-color="#4f6769"/>
+    </linearGradient>
+    <linearGradient id="towerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fffdf8"/>
+      <stop offset="62%" stop-color="#ede6d6"/>
+      <stop offset="100%" stop-color="#c7c4ba"/>
+    </linearGradient>
+    <linearGradient id="sailMain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="65%" stop-color="#f3e7ce"/>
+      <stop offset="100%" stop-color="#d8c5a3"/>
+    </linearGradient>
+    <linearGradient id="sailJib" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff9eb"/>
+      <stop offset="100%" stop-color="#dfcea9"/>
+    </linearGradient>
+    <radialGradient id="lampBeam" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffea9c" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#f6cc68" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f6cc68" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softCloud" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- Sky wash -->
+  <rect width="1600" height="535" fill="url(#sky)"/>
+  <rect width="1600" height="535" fill="url(#sunGlow)"/>
+
+  <!-- Soft painterly clouds -->
+  <g filter="url(#softCloud)" opacity="0.72">
+    <ellipse cx="260" cy="128" rx="220" ry="38" fill="#ffffff"/>
+    <ellipse cx="420" cy="112" rx="140" ry="26" fill="#fffdf6"/>
+    <ellipse cx="1280" cy="118" rx="250" ry="42" fill="#ffffff"/>
+    <ellipse cx="1110" cy="142" rx="165" ry="24" fill="#fffaf0"/>
+    <ellipse cx="820" cy="172" rx="290" ry="26" fill="#fffcf7" opacity="0.65"/>
+    <ellipse cx="1440" cy="230" rx="180" ry="24" fill="#fff5df" opacity="0.6"/>
+  </g>
+
+  <!-- Distant misty coastal headlands -->
+  <path d="M0,475 Q170,412 370,432 Q520,446 660,474 L660,515 L0,515 Z" fill="#9ebdbf" opacity="0.52"/>
+  <path d="M980,478 Q1150,438 1310,448 Q1445,456 1600,418 L1600,515 L980,515 Z" fill="#89adb3" opacity="0.58"/>
+  <path d="M1190,486 Q1350,455 1485,460 Q1545,462 1600,442 L1600,515 L1190,515 Z" fill="#5e8a92" opacity="0.52"/>
+
+  <!-- Warm rising sun on horizon -->
+  <circle cx="1220" cy="488" r="54" fill="#f9d27b" opacity="0.92"/>
+  <circle cx="1220" cy="488" r="36" fill="#ffefc2" opacity="0.95"/>
+
+  <!-- Ocean band -->
+  <rect x="0" y="486" width="1600" height="274" fill="url(#seaGrad)"/>
+
+  <!-- Golden sunlight shimmer path on sea -->
+  <path d="M1155,488 L1285,488 L1355,650 L1085,650 Z" fill="url(#sunShimmer)" opacity="0.55"/>
+  <g fill="#fff0c1" opacity="0.72">
+    <rect x="1165" y="498" width="110" height="4" rx="2"/>
+    <rect x="1142" y="510" width="152" height="4" rx="2"/>
+    <rect x="1175" y="523" width="96" height="3.5" rx="2"/>
+    <rect x="1128" y="538" width="174" height="4" rx="2"/>
+    <rect x="1160" y="555" width="116" height="3.5" rx="2"/>
+    <rect x="1136" y="575" width="154" height="4" rx="2"/>
+    <rect x="1172" y="596" width="90" height="3" rx="2"/>
+  </g>
+
+  <!-- Painterly ocean wave bands -->
+  <path d="M0,514 Q160,502 330,516 T680,514 T1030,518 T1380,512 T1600,518 L1600,560 L0,560 Z" fill="#184d58" opacity="0.46"/>
+  <path d="M0,548 Q190,532 390,550 T790,546 T1190,554 T1600,542 L1600,615 L0,615 Z" fill="#256771" opacity="0.55"/>
+  <path d="M0,592 Q220,572 440,596 T890,590 T1320,598 T1600,586 L1600,670 L0,670 Z" fill="#3a7f86" opacity="0.52"/>
+  <path d="M0,636 Q240,614 480,638 T960,632 T1410,640 T1600,628 L1600,720 L0,720 Z" fill="#78aeb1" opacity="0.46"/>
+
+  <!-- White seafoam highlights -->
+  <g fill="none" stroke="#eff7f6" stroke-linecap="round" opacity="0.68">
+    <path d="M55,546 Q145,538 240,547" stroke-width="2.5"/>
+    <path d="M350,536 Q435,529 525,537" stroke-width="2"/>
+    <path d="M620,564 Q730,554 845,565" stroke-width="2.5"/>
+    <path d="M905,544 Q995,536 1085,544" stroke-width="2"/>
+    <path d="M1325,562 Q1430,552 1545,563" stroke-width="2.5"/>
+    <path d="M140,602 Q275,588 415,603" stroke-width="3"/>
+    <path d="M560,618 Q690,606 810,619" stroke-width="2.5"/>
+    <path d="M960,608 Q1090,596 1220,610" stroke-width="2.5"/>
+    <path d="M1285,622 Q1415,610 1560,624" stroke-width="3"/>
+  </g>
+
+  <!-- Left rocky coastal headland -->
+  <g>
+    <path d="M0,295 L88,284 L172,302 L228,342 L286,396 L338,452 L364,496 L0,496 Z" fill="url(#cliffDark)"/>
+    <path d="M0,305 L82,294 L152,316 L195,368 L242,418 L272,496 L0,496 Z" fill="url(#cliffLight)" opacity="0.45"/>
+    <!-- Rocky facets -->
+    <polygon points="108,334 166,356 196,422 142,452 94,394" fill="#3a545a" opacity="0.72"/>
+    <polygon points="166,356 226,388 264,458 196,422" fill="#213b43" opacity="0.78"/>
+    <polygon points="48,374 102,402 126,488 32,488" fill="#1c363f" opacity="0.62"/>
+    <polygon points="228,414 284,432 336,492 264,492" fill="#2e4a52" opacity="0.82"/>
+    <!-- Foliage / coastal pines -->
+    <g fill="#194245">
+      <path d="M22,298 L40,248 L58,298 Z"/>
+      <path d="M44,296 L64,234 L84,296 Z"/>
+      <path d="M68,302 L86,256 L104,302 Z"/>
+      <path d="M182,326 L198,282 L214,326 Z"/>
+      <path d="M204,344 L222,294 L240,344 Z"/>
+      <path d="M228,368 L244,326 L260,368 Z"/>
+    </g>
+    <g fill="#2d5f5b" opacity="0.85">
+      <ellipse cx="42" cy="306" rx="46" ry="18"/>
+      <ellipse cx="110" cy="308" rx="48" ry="16"/>
+      <ellipse cx="188" cy="336" rx="44" ry="18"/>
+      <ellipse cx="242" cy="382" rx="42" ry="16"/>
+      <ellipse cx="288" cy="434" rx="34" ry="14"/>
+    </g>
+    <!-- Shore foam along rocks -->
+    <path d="M245,494 Q306,484 374,494 Q412,499 448,494" fill="none" stroke="#f7fbfa" stroke-width="4" stroke-linecap="round" opacity="0.82"/>
+    <path d="M276,504 Q334,496 392,504" fill="none" stroke="#dceeed" stroke-width="2.5" stroke-linecap="round" opacity="0.72"/>
+  </g>
+
+  <!-- Classic Coastal Lighthouse on left cliff -->
+  <g transform="translate(106, 114)">
+    <!-- Soft lantern halo -->
+    <circle cx="38" cy="38" r="46" fill="url(#lampBeam)"/>
+    <!-- Tower body -->
+    <polygon points="22,52 54,52 64,174 12,174" fill="url(#towerGrad)"/>
+    <!-- Subtle shadow stripe -->
+    <polygon points="44,52 54,52 64,174 48,174" fill="#183d49" opacity="0.14"/>
+    <!-- Decorative band -->
+    <polygon points="18,108 58,108 60,126 16,126" fill="#1d5e66" opacity="0.88"/>
+    <!-- Gallery deck -->
+    <rect x="14" y="47" width="48" height="7" rx="2" fill="#143a47"/>
+    <rect x="18" y="41" width="40" height="6" fill="#215560"/>
+    <!-- Lantern glass room -->
+    <rect x="24" y="25" width="28" height="17" fill="#ffe69c"/>
+    <line x1="33" y1="25" x2="33" y2="42" stroke="#143a47" stroke-width="1.8"/>
+    <line x1="43" y1="25" x2="43" y2="42" stroke="#143a47" stroke-width="1.8"/>
+    <!-- Dome cap -->
+    <path d="M20,25 Q38,8 56,25 Z" fill="#143a47"/>
+    <line x1="38" y1="7" x2="38" y2="16" stroke="#143a47" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Windows & door -->
+    <rect x="34" y="72" width="8" height="13" rx="4" fill="#173d4a"/>
+    <rect x="34" y="138" width="9" height="14" rx="4" fill="#173d4a"/>
+    <!-- Base stone -->
+    <rect x="8" y="170" width="60" height="8" rx="2" fill="#27464e"/>
+  </g>
+
+  <!-- Wooden Sailboat gliding on the swells -->
+  <g transform="translate(335, 344)">
+    <!-- Water reflection -->
+    <ellipse cx="92" cy="184" rx="82" ry="9" fill="#0f3443" opacity="0.24"/>
+    <path d="M36,188 Q92,196 148,187" fill="none" stroke="#f7fbfa" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+    <!-- Mast & boom -->
+    <line x1="94" y1="16" x2="94" y2="156" stroke="#2c3e45" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="94" y1="146" x2="156" y2="144" stroke="#47595e" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Mainsail -->
+    <path d="M97,22 C136,56 154,102 154,142 L97,144 Z" fill="url(#sailMain)" stroke="#cbb998" stroke-width="1"/>
+    <!-- Jib sail -->
+    <path d="M91,26 C62,64 38,108 26,144 L91,143 Z" fill="url(#sailJib)" stroke="#d2c09f" stroke-width="1"/>
+    <!-- Pennant -->
+    <path d="M94,16 L114,21 L94,25 Z" fill="#d49635"/>
+    <!-- Hull -->
+    <path d="M18,152 L166,152 L152,174 C118,182 54,182 28,173 Z" fill="#143c4a"/>
+    <path d="M22,158 L162,158 L158,164 L25,164 Z" fill="#d8a245"/>
+    <path d="M28,171 C64,179 120,179 152,171 L147,178 C114,185 58,185 33,178 Z" fill="#0c2631"/>
+    <!-- Bow wake -->
+    <path d="M150,176 Q174,172 196,178" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+    <path d="M12,176 Q32,172 50,177" fill="none" stroke="#eef7f6" stroke-width="2" stroke-linecap="round" opacity="0.72"/>
+  </g>
+
+  <!-- Graceful coastal seabirds -->
+  <g fill="none" stroke="#18424f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.65">
+    <path d="M242,196 Q254,184 266,195 Q278,184 290,196"/>
+    <path d="M318,224 Q327,216 336,223 Q345,216 354,224"/>
+    <path d="M1125,214 Q1135,205 1145,213 Q1155,205 1165,214"/>
+    <path d="M1196,184 Q1203,178 1210,183 Q1217,178 1224,184"/>
+  </g>
+
+  <!-- Smooth bottom transition into page cream parchment -->
+  <rect x="0" y="595" width="1600" height="165" fill="url(#bottomFade)"/>
+</svg>
