@@ -450,11 +450,12 @@ h2 {
 .compass-dial-wrap {
   display: grid;
   place-items: center;
+  width: 100%;
 }
 
 .compass-rose-stage {
   display: grid;
-  grid-template-columns: auto 232px auto;
+  grid-template-columns: minmax(156px, auto) 232px minmax(156px, auto);
   grid-template-rows: auto 232px auto;
   gap: 14px;
   align-items: center;
@@ -542,7 +543,8 @@ h2 {
 
 .bearing-label {
   display: grid;
-  line-height: 1.2;
+  min-width: 0;
+  line-height: 1.24;
 }
 
 .bearing-title {
@@ -1377,6 +1379,70 @@ h2 {
   }
 }
 
+@media (max-width: 720px) {
+  /* Clean mobile compass: dial above a crisp 2x2 button grid with zero overlap */
+  .compass-rose-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .dial-face {
+    grid-column: auto;
+    grid-row: auto;
+    width: 196px;
+    height: 196px;
+  }
+
+  .bearing-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+  }
+
+  .pos-north,
+  .pos-east,
+  .pos-south,
+  .pos-west {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .bearing-btn {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 8px;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+    padding: 13px 14px;
+  }
+
+  .bearing-num {
+    width: 28px;
+    height: 28px;
+    font-size: 0.9rem;
+  }
+
+  .bearing-label {
+    width: 100%;
+  }
+
+  .bearing-title {
+    font-size: 1.04rem;
+  }
+
+  .bearing-cue {
+    margin-top: 3px;
+    font-size: 0.84rem;
+    white-space: normal;
+  }
+}
+
 @media (max-width: 680px) {
   .site-header {
     padding: 8px 10px 0;
@@ -1424,42 +1490,6 @@ h2 {
 
   .gold-rule {
     max-width: 42px;
-  }
-
-  /* Clean mobile compass: dial above a crisp 2x2 button grid with zero overlap */
-  .compass-rose-stage {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-    width: 100%;
-  }
-
-  .dial-face {
-    width: 196px;
-    height: 196px;
-  }
-
-  .bearing-tabs {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
-    width: 100%;
-  }
-
-  .bearing-btn {
-    min-width: 0;
-    width: 100%;
-    padding: 11px 12px;
-  }
-
-  .bearing-title {
-    font-size: 0.98rem;
-  }
-
-  .bearing-cue {
-    font-size: 0.78rem;
-    white-space: normal;
   }
 
   /* Clean single-column pillar cards */
